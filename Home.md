@@ -59,7 +59,7 @@
 ```
 ## Ссылки
 ---
-1. Ссылка на проект: [https://gitlab.com/CakeWalker/KNNClassifier](https://gitlab.com/CakeWalker/KNNClassifier)
+1. Ссылка на проект: [ТЫК!](https://github.com/CakeWalker1337/KNNClassifier)
 
 2. Листинги кода:
 
